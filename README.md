@@ -1,13 +1,29 @@
-### Hobo Here! 👋
+# Randy Johnson
 
-I’m currently diving into **Python**, taking a slow and steady approach to modern programming. I have a classic background in **CBASIC** alongside early **HTML and JavaScript**, and I'm enjoying bridging those foundational logic skills with modern tools.
+I find what's broken. Twenty-five years of it — aircraft electronics, ambulances, bank phone systems, and now software.
 
-**Currently learning:** Python fundamentals, Git, and GitHub workflows.
+## How I work
 
-**Current goal:** Building fun, interactive "e-toy" apps and mini-games for my kids and Family,
-then releasing them out into the wild. Enjoy.
+I direct these projects rather than author them. I write the spec, Claude writes the code, and I review it, run it, and try to break it. I'd rather say that up front than have you wonder about it.
 
-**Background:** Former web builder with roots in classic BASIC programming.
+That split is also the work I'm looking for: specifying behaviour, reviewing what comes back, and finding the case nobody tested.
 
+## What I've found
 
-Feel free to follow along as I learn, experiment, break and start sharing my projects here!
+- **Built on an ultrawide, shipped to a 1366×768 laptop.** My mother runs my programs on a much smaller screen than the 3440×1440 one I develop on. Half the UI was off the edge. Now I check the small screen before I call anything done.
+
+## Before software
+
+- **US Marine Corps, MCAS El Toro — 1994–97.** Aviation Electrical Systems Technician: troubleshooting, diagnosing and repairing aircraft electronic components.
+- **Laurel Volunteer Ambulance — 2009–13.** EMT-Intermediate and ambulance operator. Diagnosis under time pressure, with incomplete information.
+- **Wells Fargo Banker Connection, Billings — 2011–14.** Telecom and retail banker support: remote troubleshooting for people who couldn't see what I was seeing.
+- **Superior Products, Las Vegas — 2002–06.** Built, launched and maintained the company website.
+- Started on a Commodore 64C, self-taught in Commodore BASIC.
+
+## Elsewhere
+
+- [hobochocolate.com](https://hobochocolate.com) — every project written up in plain English, including what broke along the way
+- [linkedin.com/in/randy-j-johnson](https://www.linkedin.com/in/randy-j-johnson)
+- hello@hobochocolate.com
+
+*Currently looking for remote QA, software test or IT support work — part-time or contract.*
