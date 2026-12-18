@@ -11,6 +11,7 @@ That split is also the work I'm looking for: specifying behaviour, reviewing wha
 ## What I've found
 
 - **Built on an ultrawide, shipped to a 1366×768 laptop.** My mother runs my programs on a much smaller screen than the 3440×1440 one I develop on. Half the UI was off the edge. Now I check the small screen before I call anything done.
+- **A scroll down the sidebar was silently editing the picture.** In Stereogram Studio, sliders and dropdowns took the mouse wheel, so running the wheel past them to reach a control further down would change a value on the way. The wheel now only ever scrolls; to set a control you drag it, click the groove, or use the arrow keys.
 
 ## Before software
 
